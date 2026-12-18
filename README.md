@@ -28,6 +28,6 @@
 
 - [일덥 이벤트 포팅 모드](https://github.com/Bubblyx86/MHXX-events-on-MHGU-Recomp) 
   - 링크 들어가서 초록색 Code 버튼 클릭 -> Download ZIP -> 아무대나 받고 Installer.cmd를 실행 -> Recomp 실행 파일 지정 -> 설치 완료
-  - 모드 로드 순서를 KoreanPatch가 맨 아래로 위치하도록 해주세요.
+  - 모드 로드 순서를 KoreanPatch가 맨 아래로 위치하도록 해주세요. (모드 충돌 표시는 기능상 문제 없습니다.)
 
 ### 한글패치 출처 : https://blog.naver.com/dudaos1123/221390808374
